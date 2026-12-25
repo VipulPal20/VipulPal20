@@ -1,33 +1,11 @@
-<img src="./vipul-motion.gif" width="100%" alt="Vipul Pal — AI engineering, computer vision and agents · New Delhi">
+<img src="./delhi-after-dark.gif" width="100%" alt="Vipul Pal, AI engineering in New Delhi. Pixel sunset over the city.">
+<img src="./player-one.gif" width="100%" alt="VipulPal20. Final-year AI and ML student and AI engineering intern. Hosted events for around 7,000 people. 160 kg deadlift. Computer vision and AI agents.">
 
-[LinkedIn](https://linkedin.com/in/vipul2005) &nbsp; · &nbsp; [Email me](mailto:vipul20pal@gmail.com) &nbsp; · &nbsp; [Try BhashaBench ↗](https://bhashabench.indyacart-decor.workers.dev/)
+<p align="center"><b>Give me a mic, a barbell, or a model that keeps getting it wrong.</b><br>I'm Vipul. I like a live audience and a hard problem.</p>
 
-I'm Vipul, a final-year AI & ML student and AI engineering intern in New Delhi. I build tools that read documents, answer questions about study material, and track movement through a webcam.
+<p align="center"><a href="https://linkedin.com/in/vipul2005"><b>LinkedIn</b></a> &nbsp; / &nbsp; <a href="mailto:vipul20pal@gmail.com"><b>Email me</b></a> &nbsp; / &nbsp; <a href="https://bhashabench.indyacart-decor.workers.dev/"><b>Try BhashaBench &#8599;</b></a></p>
 
-## What I'm building
+<p align="center"><a href="https://github.com/VipulPal20/BhashaBench"><img width="33%" src="./bhasha.gif" alt="BhashaBench - multilingual evaluation"></a><a href="https://github.com/VipulPal20/Agentic-TutorAI"><img width="33%" src="./tutor.gif" alt="Agentic-TutorAI - study agent"></a><a href="https://github.com/VipulPal20/AI-FitnessCoach"><img width="33%" src="./fitness.gif" alt="AI-FitnessCoach - pose tracking"></a></p>
 
-**[BhashaBench](https://github.com/VipulPal20/BhashaBench)** &nbsp; / &nbsp; Multilingual evaluation
+<p align="center"><code>Python</code> &nbsp; <code>PyTorch</code> &nbsp; <code>OpenCV</code> &nbsp; <code>LangGraph</code> &nbsp; <code>FastAPI</code> &nbsp; <code>React</code></p>
 
-An address extractor can get every field right except the PIN and still send a parcel to the wrong place. I built BhashaBench to see where extraction breaks across 150 examples covering Hinglish addresses, Indic digits, and Hindi–English invoices.
-
-**[Agentic-TutorAI](https://github.com/VipulPal20/Agentic-TutorAI)** &nbsp; / &nbsp; Document AI
-
-I wanted to ask questions about my own notes, including scanned pages. This tutor uses OCR to read the pages and retrieves relevant passages before answering.
-
-**[AI-FitnessCoach](https://github.com/VipulPal20/AI-FitnessCoach)** &nbsp; / &nbsp; Computer vision
-
-A webcam workout tracker that uses body landmarks to recognize exercises and count reps in real time. No wearables required.
-
-## My toolkit
-
-| Area | Tools |
-| :--- | :--- |
-| Models & vision | Python, PyTorch, TensorFlow, scikit-learn, OpenCV |
-| Agents & retrieval | LangGraph, LangChain, PostgreSQL, pgvector |
-| Data & apps | NumPy, pandas, SQL, FastAPI, React |
-
-## Let's build together
-
-I'm open to **open-source collaborations** on multilingual evaluation, computer vision, and AI agents. If you've found an example that trips up a model, [send it my way](mailto:vipul20pal@gmail.com).
-
-[Explore my repositories →](https://github.com/VipulPal20?tab=repositories)
